@@ -1,0 +1,7 @@
+# Core runtime — stdlib only (asyncio, json, dataclasses).
+# Optional: uncomment for real LLM-backed decomposition/agents.
+# openai>=1.0.0
+
+# Dev / demo
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
