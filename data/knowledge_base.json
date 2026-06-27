@@ -1,0 +1,40 @@
+{
+  "documents": [
+    {
+      "id": "doc_001",
+      "title": "Introduction to Agentic AI Systems",
+      "tags": ["agentic-ai", "orchestration", "multi-agent"],
+      "content": "Agentic AI systems decompose complex tasks into discrete steps executed by specialized agents. Each agent owns a narrow capability such as retrieval, analysis, or writing. An orchestrator coordinates dependencies and streams partial results to the user. Manual batching groups independent steps for parallel execution while preserving order across dependent stages."
+    },
+    {
+      "id": "doc_002",
+      "title": "Async Pipeline Patterns for LLM Workflows",
+      "tags": ["async", "pipeline", "streaming"],
+      "content": "Async pipelines use asyncio.gather within topological batches to maximize throughput without violating dependency constraints. Streaming partial outputs improves perceived latency. Explicit failure policies (retry, skip, abort) are preferable to opaque framework defaults because operators can reason about recovery behavior under load."
+    },
+    {
+      "id": "doc_003",
+      "title": "Retrieval-Augmented Generation Best Practices",
+      "tags": ["rag", "retrieval", "knowledge-base"],
+      "content": "Effective retrieval starts with a curated knowledge base and transparent scoring. Keyword overlap and embedding similarity are common approaches. Downstream analyzers should consume structured retrieval output rather than re-parsing raw text. Writers synthesize insights into user-facing deliverables with clear section boundaries."
+    },
+    {
+      "id": "doc_004",
+      "title": "Failure Handling in Multi-Step AI Pipelines",
+      "tags": ["reliability", "retries", "graceful-degradation"],
+      "content": "Not all step failures are equal. Retriever outages should abort the pipeline because downstream agents lack source material. Analyzer failures can often be skipped when the writer can fall back to raw documents. Transient errors such as timeouts or rate limits warrant bounded retries with exponential backoff in production systems."
+    },
+    {
+      "id": "doc_005",
+      "title": "Scaling Multi-Agent Orchestration",
+      "tags": ["scaling", "batching", "concurrency"],
+      "content": "As task volume grows, in-memory orchestration becomes a bottleneck. Event queues, worker pools, and persistent step state enable horizontal scaling. Batching logic must remain deterministic so replay and debugging stay tractable. Monitoring per-agent latency exposes stragglers within parallel batches."
+    },
+    {
+      "id": "doc_006",
+      "title": "Renewable Energy Market Trends 2025",
+      "tags": ["energy", "solar", "wind", "market"],
+      "content": "Solar capacity additions reached record levels in 2025 driven by declining panel costs and policy incentives. Wind deployment grew in offshore markets while onshore projects faced permitting delays. Battery storage paired with renewables improved grid stability. Investors weighed trade-offs between rapid deployment and supply chain concentration in key manufacturing regions."
+    }
+  ]
+}
